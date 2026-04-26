@@ -1,0 +1,13 @@
+C:\Users\Zeng\source\repos\SuperAdventure1\SuperAdventure1\bin\Debug\SuperAdventure1.exe.config
+C:\Users\Zeng\source\repos\SuperAdventure1\SuperAdventure1\bin\Debug\SuperAdventure1.exe
+C:\Users\Zeng\source\repos\SuperAdventure1\SuperAdventure1\bin\Debug\SuperAdventure1.pdb
+C:\Users\Zeng\source\repos\SuperAdventure1\SuperAdventure1\bin\Debug\Engine.dll
+C:\Users\Zeng\source\repos\SuperAdventure1\SuperAdventure1\bin\Debug\Engine.pdb
+C:\Users\Zeng\source\repos\SuperAdventure1\SuperAdventure1\obj\Debug\SuperAdventure.csproj.AssemblyReference.cache
+C:\Users\Zeng\source\repos\SuperAdventure1\SuperAdventure1\obj\Debug\SuperAdventure1.Properties.Resources.resources
+C:\Users\Zeng\source\repos\SuperAdventure1\SuperAdventure1\obj\Debug\SuperAdventure.SuperAdventure.resources
+C:\Users\Zeng\source\repos\SuperAdventure1\SuperAdventure1\obj\Debug\SuperAdventure.csproj.GenerateResource.cache
+C:\Users\Zeng\source\repos\SuperAdventure1\SuperAdventure1\obj\Debug\SuperAdventure.csproj.CoreCompileInputs.cache
+C:\Users\Zeng\source\repos\SuperAdventure1\SuperAdventure1\obj\Debug\SuperAdventure.csproj.CopyComplete
+C:\Users\Zeng\source\repos\SuperAdventure1\SuperAdventure1\obj\Debug\SuperAdventure1.exe
+C:\Users\Zeng\source\repos\SuperAdventure1\SuperAdventure1\obj\Debug\SuperAdventure1.pdb

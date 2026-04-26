@@ -1,0 +1,6 @@
+C:\Users\Zeng\source\repos\SuperAdventure1\Engine\bin\Debug\Engine.dll
+C:\Users\Zeng\source\repos\SuperAdventure1\Engine\bin\Debug\Engine.pdb
+C:\Users\Zeng\source\repos\SuperAdventure1\Engine\obj\Debug\Engine.csproj.AssemblyReference.cache
+C:\Users\Zeng\source\repos\SuperAdventure1\Engine\obj\Debug\Engine.csproj.CoreCompileInputs.cache
+C:\Users\Zeng\source\repos\SuperAdventure1\Engine\obj\Debug\Engine.dll
+C:\Users\Zeng\source\repos\SuperAdventure1\Engine\obj\Debug\Engine.pdb

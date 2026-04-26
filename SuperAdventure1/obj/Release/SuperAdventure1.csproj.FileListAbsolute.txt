@@ -1,0 +1,5 @@
+C:\Users\Zeng\source\repos\SuperAdventure1\SuperAdventure1\obj\Release\SuperAdventure1.csproj.AssemblyReference.cache
+C:\Users\Zeng\source\repos\SuperAdventure1\SuperAdventure1\obj\Release\SuperAdventure1.Properties.Resources.resources
+C:\Users\Zeng\source\repos\SuperAdventure1\SuperAdventure1\obj\Release\SuperAdventure.SuperAdventure.resources
+C:\Users\Zeng\source\repos\SuperAdventure1\SuperAdventure1\obj\Release\SuperAdventure1.csproj.GenerateResource.cache
+C:\Users\Zeng\source\repos\SuperAdventure1\SuperAdventure1\obj\Release\SuperAdventure1.csproj.CoreCompileInputs.cache
